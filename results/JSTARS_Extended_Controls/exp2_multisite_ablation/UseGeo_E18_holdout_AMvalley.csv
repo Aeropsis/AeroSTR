@@ -1,0 +1,2 @@
+dataset,model,block,frames,symmetric_point_distance_m,point_to_plane_distance_m,Precision_0.5m,Completeness_0.5m,F_score_0.5m,F_score_0.2m,F_score_1.0m,distance_p95_m,prediction_points,reference_points,prediction_points_before_voxel_fusion
+UseGeo,b1_holdout_AMvalley_v2_s17,macro,828,0.5654210913836465,0.4121765006710985,0.5409334882471121,0.9175350397413592,0.680496663410269,0.31464076526155604,0.8739536403138212,2.0146131039529096,11448703.333333334,8085188.333333333,11622183.333333334

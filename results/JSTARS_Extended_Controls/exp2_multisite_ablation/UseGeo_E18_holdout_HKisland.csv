@@ -1,0 +1,2 @@
+dataset,model,block,frames,symmetric_point_distance_m,point_to_plane_distance_m,Precision_0.5m,Completeness_0.5m,F_score_0.5m,F_score_0.2m,F_score_1.0m,distance_p95_m,prediction_points,reference_points,prediction_points_before_voxel_fusion
+UseGeo,b1_holdout_HKisland_v2_s17,macro,828,0.6213209665094455,0.445746582768072,0.4777984318640782,0.9198500679973692,0.6289091243835744,0.26752260937580763,0.8539022021589907,2.148551186513918,11474128.0,8085188.333333333,11622183.333333334

@@ -1,0 +1,2 @@
+dataset,model,block,frames,symmetric_point_distance_m,point_to_plane_distance_m,Precision_0.5m,Completeness_0.5m,F_score_0.5m,F_score_0.2m,F_score_1.0m,distance_p95_m,prediction_points,reference_points,prediction_points_before_voxel_fusion
+UseGeo,b1_holdout_HKairport_v2_s17,macro,828,0.5564156311272624,0.4077904490457036,0.5423638206845499,0.9098976812220664,0.6794591920171099,0.31604556449786786,0.8732218679212277,1.9529373013897409,11445634.0,8085188.333333333,11622183.333333334

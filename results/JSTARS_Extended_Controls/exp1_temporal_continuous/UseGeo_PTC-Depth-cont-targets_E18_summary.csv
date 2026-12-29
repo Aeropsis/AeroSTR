@@ -1,0 +1,2 @@
+dataset,model,block,frames,symmetric_point_distance_m,point_to_plane_distance_m,Precision_0.5m,Completeness_0.5m,F_score_0.5m,F_score_0.2m,F_score_1.0m,distance_p95_m,prediction_points,reference_points,prediction_points_before_voxel_fusion
+UseGeo,PTC-Depth-cont-targets,macro,828,3.2985345033419384,2.3192410353111605,0.13740470702480906,0.5444628112468163,0.2192211926883013,0.07831465172755059,0.364244287526464,12.21713664189322,11555356.333333334,8085188.333333333,11622183.333333334
